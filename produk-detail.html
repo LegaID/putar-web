@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Produk — PUTAR Jam Tangan Daur Ulang</title>
+  <meta name="description" content="Detail spesifikasi jam tangan daur ulang PUTAR yang casing dan strap-nya dibuat dari limbah tutup botol dan sampah plastik.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER STICKY -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="PUTAR Beranda">
+        <img src="assets/logo.png" alt="Logo PUTAR — Waktu yang Tidak Terbuang" class="brand-logo-img">
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">HOME</a></li>
+          <li><a href="produk.html" class="nav-link active">PRODUK</a></li>
+          <li><a href="about.html" class="nav-link">ABOUT US</a></li>
+          <li>
+            <a href="keranjang.html" class="nav-link">
+              KERANJANG <span class="cart-badge" aria-label="Jumlah item keranjang">0</span>
+            </a>
+          </li>
+          <li><a href="akun.html" class="nav-link">AKUN</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container" id="productDetailContent">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="produk.html">Produk</a>
+          <span aria-hidden="true">/</span>
+          <span id="breadcrumbProductName">PUTAR Seri 01</span>
+        </nav>
+
+        <div class="detail-grid">
+          <div class="detail-gallery">
+            <div class="detail-image-box">
+              <img id="detailImg" src="assets/produk-3/foto-01.jpg" alt="Produk PUTAR" class="detail-image">
+            </div>
+            <div class="detail-thumbs" id="detailThumbs" aria-label="Galeri foto produk"></div>
+          </div>
+
+          <div>
+            <span class="eyebrow" id="detailCategory">JAM TANGAN</span>
+            <h1 class="detail-title" id="detailName">PUTAR Jam Tangan</h1>
+            <p class="detail-price" id="detailPrice">Rp 300.000</p>
+
+            <div class="detail-actions">
+              <button type="button" id="detailAddToCartBtn" class="btn btn-primary">
+                Tambah ke Keranjang
+              </button>
+            </div>
+
+            <div class="detail-story-box">
+              <h2>Cerita Produk</h2>
+              <p id="detailStoryText">
+                Casing dan strap jam ini terbuat dari tutup botol plastik bekas yang dikumpulkan, dicacah, lalu dicetak menjadi bentuk baru.
+              </p>
+            </div>
+
+            <div class="specs-table-wrap">
+              <h2>Spesifikasi</h2>
+              <table class="specs-table">
+                <tbody id="detailSpecsBody">
+                  <tr>
+                    <th scope="row">Harga</th>
+                    <td>Rp 300.000</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="download-row">
+              <!-- // TODO: taruh file assets/brosur.pdf -->
+              <a href="assets/brosur.pdf" download class="btn btn-outline">Unduh Brosur</a>
+              <!-- // TODO: taruh file assets/fact-sheet.pdf -->
+              <a href="assets/fact-sheet.pdf" download class="btn btn-outline">Unduh Fact Sheet</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DARI LIMBAH JADI JAM -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header-center fade-up">
+          <span class="eyebrow eyebrow-accent">PROSES SIRKULAR</span>
+          <h2 class="section-heading">Dari Limbah Jadi Jam</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-step fade-up">
+            <div class="step-badge" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              </svg>
+            </div>
+            <h3>Pengumpulan</h3>
+            <p>Tutup botol plastik bekas dikumpulkan dan dipilah agar tidak terbuang menjadi limbah.</p>
+          </article>
+
+          <article class="timeline-step fade-up">
+            <div class="step-badge" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+              </svg>
+            </div>
+            <h3>Pencacahan</h3>
+            <p>Material dibersihkan lalu dicacah menjadi serpihan plastik siap olah.</p>
+          </article>
+
+          <article class="timeline-step fade-up">
+            <div class="step-badge" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 2"/>
+              </svg>
+            </div>
+            <h3>Pencetakan</h3>
+            <p>Serpihan dicetak menjadi bentuk casing dan strap jam tangan yang tahan lama.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER BERSAMA -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="footer-logo-capsule" aria-label="PUTAR Beranda">
+        <img src="assets/logo.png" alt="Logo PUTAR" class="footer-logo-img" loading="lazy">
+      </a>
+      <p class="footer-brand">PUTAR. Waktu yang Tidak Terbuang</p>
+
+      <div class="footer-links-row">
+        <a href="https://instagram.com/putarwaktu.ofc" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti email asli -->
+        <a href="mailto:hello@putar.id">Email</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link YouTube asli -->
+        <a href="#">YouTube</a>
+      </div>
+
+      <div class="footer-links-row">
+        <!-- // TODO: ganti link kebijakan privasi -->
+        <a href="#">Kebijakan Privasi</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link syarat & ketentuan -->
+        <a href="#">Syarat &amp; Ketentuan</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link info pengiriman -->
+        <a href="#">Info Pengiriman</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PUTAR. Hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+

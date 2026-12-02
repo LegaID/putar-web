@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akun PUTAR — Masuk atau Daftar | Jam Tangan Daur Ulang</title>
+  <meta name="description" content="Masuk atau daftar akun PUTAR untuk mengikuti perjalanan jam tangan daur ulang dari tutup botol dan sampah plastik.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER STICKY -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="PUTAR Beranda">
+        <img src="assets/logo.png" alt="Logo PUTAR — Waktu yang Tidak Terbuang" class="brand-logo-img">
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">HOME</a></li>
+          <li><a href="produk.html" class="nav-link">PRODUK</a></li>
+          <li><a href="about.html" class="nav-link">ABOUT US</a></li>
+          <li>
+            <a href="keranjang.html" class="nav-link">
+              KERANJANG <span class="cart-badge" aria-label="Jumlah item keranjang">0</span>
+            </a>
+          </li>
+          <li><a href="akun.html" class="nav-link active">AKUN</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="auth-card fade-up">
+          <h1 id="authTitle">Masuk ke Akun PUTAR</h1>
+          <p class="auth-subtitle">Waktu yang Tidak Terbuang bersama gerakan #PutarBumi</p>
+
+          <div id="authFeedback" class="auth-feedback" role="status" aria-live="polite"></div>
+
+          <form id="authForm" novalidate>
+            <div class="form-group" id="authNameGroup" hidden>
+              <label for="authName" class="form-label">Nama Lengkap</label>
+              <input type="text" id="authName" class="form-control" placeholder="Masukkan nama lengkap" autocomplete="name">
+              <p class="form-error" id="authNameError"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="authEmail" class="form-label">Email</label>
+              <input type="email" id="authEmail" class="form-control" placeholder="nama@email.com" autocomplete="email" required>
+              <p class="form-error" id="authEmailError"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="authPassword" class="form-label">Kata Sandi</label>
+              <input type="password" id="authPassword" class="form-control" placeholder="Minimal 6 karakter" autocomplete="current-password" required>
+              <p class="form-error" id="authPasswordError"></p>
+            </div>
+
+            <button type="submit" id="authSubmitBtn" class="btn btn-primary auth-submit-btn">Masuk</button>
+          </form>
+
+          <div class="auth-toggle-row">
+            <span id="authTogglePrompt">Belum punya akun?</span>
+            <button type="button" id="authToggleBtn" class="auth-toggle-btn">Daftar sekarang</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER BERSAMA -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p class="footer-brand">PUTAR. Waktu yang Tidak Terbuang</p>
+
+      <div class="footer-links-row">
+        <a href="https://instagram.com/putarwaktu.ofc" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti email asli -->
+        <a href="mailto:hello@putar.id">Email</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link YouTube asli -->
+        <a href="#">YouTube</a>
+      </div>
+
+      <div class="footer-links-row">
+        <!-- // TODO: ganti link kebijakan privasi -->
+        <a href="#">Kebijakan Privasi</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link syarat & ketentuan -->
+        <a href="#">Syarat &amp; Ketentuan</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link info pengiriman -->
+        <a href="#">Info Pengiriman</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PUTAR. Hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+

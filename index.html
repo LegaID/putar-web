@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PUTAR — Waktu yang Tidak Terbuang | Jam Tangan Daur Ulang</title>
+  <meta name="description" content="PUTAR adalah jam tangan daur ulang dari limbah tutup botol plastik dan sampah plastik. Waktu yang Tidak Terbuang bersama ekonomi sirkular.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER STICKY -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="PUTAR Beranda">
+        <img src="assets/logo.png" alt="Logo PUTAR — Waktu yang Tidak Terbuang" class="brand-logo-img">
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">HOME</a></li>
+          <li><a href="produk.html" class="nav-link">PRODUK</a></li>
+          <li><a href="about.html" class="nav-link">ABOUT US</a></li>
+          <li>
+            <a href="keranjang.html" class="nav-link">
+              KERANJANG <span class="cart-badge" aria-label="Jumlah item keranjang">0</span>
+            </a>
+          </li>
+          <li><a href="akun.html" class="nav-link">AKUN</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content fade-up">
+          <span class="eyebrow">EKONOMI SIRKULAR • JAM TANGAN DAUR ULANG</span>
+          <h1 class="hero-headline">
+            <span class="highlight">Waktu</span> yang Tidak Terbuang
+          </h1>
+          <p class="hero-subheadline">
+            PUTAR adalah jam tangan yang casing dan strap-nya dibuat dari limbah tutup botol plastik daur ulang. Setiap putaran waktu di pergelangan tanganmu ikut memutar kembali sampah menjadi barang bernilai.
+          </p>
+          <div class="hero-actions">
+            <a href="produk.html" class="btn btn-primary">Jelajahi Produk</a>
+            <a href="about.html" class="btn btn-outline">Tentang PUTAR</a>
+          </div>
+        </div>
+
+        <div class="hero-visual fade-up">
+          <div class="orbit-ring hero-orbit" aria-hidden="true"></div>
+          <div class="hero-image-card">
+            <img src="assets/produk-3/foto-01.jpg" alt="Jam tangan daur ulang PUTAR dari limbah tutup botol plastik bersama tutup botol dan cacahan plastik" class="hero-img">
+            <div class="hero-cycle-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M21 12a9 9 0 1 1-3-6.7L21 8"/>
+                <path d="M21 3v5h-5"/>
+              </svg>
+              <span>Dari Tutup Botol Jadi Penunjuk Waktu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TEASER VIDEO -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header-center fade-up">
+          <span class="eyebrow eyebrow-accent">KISAH DI BALIK PUTAR</span>
+          <h2 class="section-heading">Perjalanan Tutup Botol Menjadi Jam Tangan</h2>
+        </div>
+
+        <div class="video-wrapper fade-up">
+          <video id="teaserVideo" class="teaser-video" controls poster="assets/produk-3/foto-02.jpg" preload="none">
+            <source src="assets/teaser.mp4" type="video/mp4">
+            Browser Anda tidak mendukung pemutaran video HTML5.
+          </video>
+
+          <div class="video-placeholder-overlay" id="teaserPlayTrigger" role="button" tabindex="0" aria-label="Putar video teaser perjalanan tutup botol menjadi jam tangan">
+            <div class="play-circle-btn">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <p class="video-placeholder-title">Putar Video Teaser</p>
+            <p class="video-placeholder-note" id="teaserPlaceholderNote">
+              Sumber video: assets/teaser.mp4
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KENAPA PUTAR? -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header-center fade-up">
+          <span class="eyebrow">NILAI KAMI</span>
+          <h2 class="section-heading">Kenapa PUTAR?</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card fade-up">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Dari Tutup Botol</h3>
+            <p class="feature-desc">
+              Casing dan strap dibuat dari limbah tutup botol plastik yang sering luput didaur ulang.
+            </p>
+          </article>
+
+          <article class="feature-card fade-up">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 2"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Satu Jam, Satu Cerita</h3>
+            <p class="feature-desc">
+              Setiap jam membawa kisah perjalanan dari limbah menjadi aksesori harian.
+            </p>
+          </article>
+
+          <article class="feature-card fade-up">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L15 8.5L22 9.3L17 14L18.2 21L12 17.5L5.8 21L7 14L2 9.3L9 8.5L12 2Z"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Gaya yang Peduli</h3>
+            <p class="feature-desc">
+              Tampil estetik tanpa meninggalkan nilai keberlanjutan.
+            </p>
+          </article>
+
+          <article class="feature-card fade-up">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 12a9 9 0 1 1-3-6.7L21 8"/>
+                <path d="M21 3v5h-5"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Ekonomi Sirkular</h3>
+            <p class="feature-desc">
+              Material bekas kembali bernilai, bukan berakhir di laut atau tempat pembuangan.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PUTAR DALAM SEKILAS (INFOGRAFIS & STATISTIK) -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header-center fade-up">
+          <span class="eyebrow eyebrow-accent">DATA &amp; DAMPAK</span>
+          <h2 class="section-heading">PUTAR dalam Sekilas</h2>
+        </div>
+
+        <div class="infographic-layout">
+          <div class="infographic-frame fade-up">
+            <img
+              src="assets/infografis.png"
+              alt="Sepanjang 2024, timbulan sampah nasional Indonesia mencapai sekitar 33,79 juta ton. Sampah plastik menyumbang 19,64% atau sekitar 6,64 juta ton (SIPSN KLHK, 2024). PUTAR mengambil langkah kecil dari limbah yang kecil: tutup botol."
+              class="infographic-img"
+              loading="lazy">
+          </div>
+
+          <div class="fade-up">
+            <div class="stats-grid">
+              <div class="stat-card">
+                <div class="stat-value" data-counter="33.79" data-suffix=" juta ton">33,79 juta ton</div>
+                <div class="stat-label">Timbulan Sampah Nasional (2024)</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value" data-counter="19.64" data-suffix="%">19,64%</div>
+                <div class="stat-label">Kontribusi Sampah Plastik</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value" data-counter="6.64" data-suffix=" juta ton">6,64 juta ton</div>
+                <div class="stat-label">Total Sampah Plastik Indonesia</div>
+              </div>
+            </div>
+
+            <p class="infographic-caption">
+              Sepanjang 2024, timbulan sampah nasional Indonesia mencapai sekitar 33,79 juta ton. Sampah plastik menyumbang 19,64% atau sekitar 6,64 juta ton (SIPSN KLHK, 2024). PUTAR mengambil langkah kecil dari limbah yang kecil: tutup botol.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER BERSAMA -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="footer-logo-capsule" aria-label="PUTAR Beranda">
+        <img src="assets/logo.png" alt="Logo PUTAR" class="footer-logo-img" loading="lazy">
+      </a>
+      <p class="footer-brand">PUTAR. Waktu yang Tidak Terbuang</p>
+
+      <div class="footer-links-row">
+        <a href="https://instagram.com/putarwaktu.ofc" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti email asli -->
+        <a href="mailto:hello@putar.id">Email</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link YouTube asli -->
+        <a href="#">YouTube</a>
+      </div>
+
+      <div class="footer-links-row">
+        <!-- // TODO: ganti link kebijakan privasi -->
+        <a href="#">Kebijakan Privasi</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link syarat & ketentuan -->
+        <a href="#">Syarat &amp; Ketentuan</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link info pengiriman -->
+        <a href="#">Info Pengiriman</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PUTAR. Hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semua Produk — PUTAR Jam Tangan Daur Ulang dari Tutup Botol</title>
+  <meta name="description"
+    content="Koleksi jam tangan daur ulang PUTAR dari limbah tutup botol dan sampah plastik. Setiap pembelian ikut memutar siklus limbah menjadi barang bernilai.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER STICKY -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="PUTAR Beranda">
+        <img src="assets/logo.png" alt="Logo PUTAR — Waktu yang Tidak Terbuang" class="brand-logo-img">
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">HOME</a></li>
+          <li><a href="produk.html" class="nav-link active">PRODUK</a></li>
+          <li><a href="about.html" class="nav-link">ABOUT US</a></li>
+          <li>
+            <a href="keranjang.html" class="nav-link">
+              KERANJANG <span class="cart-badge" aria-label="Jumlah item keranjang">0</span>
+            </a>
+          </li>
+          <li><a href="akun.html" class="nav-link">AKUN</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Buka menu navigasi" aria-expanded="false"
+        aria-controls="navMenu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">KOLEKSI SIRKULAR</span>
+        <h1 class="page-banner-title">Semua Produk</h1>
+        <!-- // TODO: owner konfirmasi deskripsi karena produk sudah lebih dari jam tangan -->
+        <p class="page-banner-desc">
+          Jam tangan dari tutup botol daur ulang. Setiap pembelian ikut memutar siklus limbah menjadi barang bernilai.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Category Filter & Search Controls -->
+        <div class="produk-controls-row">
+          <div class="category-filter-bar" role="group" aria-label="Filter kategori produk">
+            <button type="button" class="cat-pill active" data-category="Semua">Semua</button>
+            <button type="button" class="cat-pill" data-category="Jam Tangan">Jam Tangan</button>
+            <button type="button" class="cat-pill" data-category="Buku">Buku</button>
+            <button type="button" class="cat-pill" data-category="Lanyard">Lanyard</button>
+            <button type="button" class="cat-pill" data-category="Manik-manik">Manik-manik</button>
+          </div>
+
+          <div class="search-bar-wrap">
+            <label for="productSearch" class="sr-only"
+              style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Cari produk</label>
+            <div class="search-input-box">
+              <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="M21 21l-4.35-4.35" />
+              </svg>
+              <input type="search" id="productSearch" class="search-input" placeholder="Cari produk..."
+                autocomplete="off">
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="products-grid" id="productGrid"></div>
+
+        <!-- Empty Search State -->
+        <div class="empty-search-state" id="emptySearchState" hidden>
+          Produk tidak ditemukan
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER BERSAMA -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="footer-logo-capsule" aria-label="PUTAR Beranda">
+        <img src="assets/logo.png" alt="Logo PUTAR" class="footer-logo-img" loading="lazy">
+      </a>
+      <p class="footer-brand">PUTAR. Waktu yang Tidak Terbuang</p>
+
+      <div class="footer-links-row">
+        <a href="https://instagram.com/putarwaktu.ofc" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti email asli -->
+        <a href="mailto:hello@putar.id">Email</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link YouTube asli -->
+        <a href="#">YouTube</a>
+      </div>
+
+      <div class="footer-links-row">
+        <!-- // TODO: ganti link kebijakan privasi -->
+        <a href="#">Kebijakan Privasi</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link syarat & ketentuan -->
+        <a href="#">Syarat &amp; Ketentuan</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link info pengiriman -->
+        <a href="#">Info Pengiriman</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PUTAR. Hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
