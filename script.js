@@ -584,4 +584,99 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
+
+  /* ------------------------------------------------------------------------
+     9. ABOUT US Dropdown Toggle (Mobile & Keyboard) + Active Subpage Highlight
+     ------------------------------------------------------------------------ */
+  const dropdowns = document.querySelectorAll('.nav-dropdown');
+  dropdowns.forEach((dd) => {
+    const toggleBtn = dd.querySelector('.nav-dropdown-toggle');
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', (e) => {
+        if (window.innerWidth <= 820) {
+          e.preventDefault();
+          e.stopPropagation();
+          const isOpen = dd.classList.toggle('open');
+          toggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+      });
+    }
+  });
+
+  const aboutSubpages = ['about.html', 'artikel.html', 'artikel-produk-1.html', 'artikel-produk-2.html', 'artikel-feature.html', 'faq.html', 'news-release.html'];
+  const rawFile = window.location.pathname.split('/').pop() || 'index.html';
+  if (aboutSubpages.includes(rawFile)) {
+    const aboutToggle = document.querySelector('.nav-dropdown-toggle');
+    if (aboutToggle) aboutToggle.classList.add('active');
+    document.querySelectorAll('.nav-dropdown-link').forEach((link) => {
+      const href = link.getAttribute('href') || '';
+      if (href === rawFile || (rawFile.startsWith('artikel-') && href === 'artikel.html')) {
+        link.classList.add('active');
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     10. FAQ Accordion & Real-Time Search (faq.html)
+     ------------------------------------------------------------------------ */
+  const faqItems = document.querySelectorAll('.faq-item');
+  const faqSearch = document.getElementById('faqSearch');
+  const faqEmptyState = document.getElementById('faqEmptyState');
+
+  faqItems.forEach((item) => {
+    const btn = item.querySelector('.faq-question');
+    if (btn) {
+      btn.addEventListener('click', () => {
+        const isOpen = item.classList.toggle('open');
+        btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    }
+  });
+
+  if (faqSearch && faqItems.length > 0) {
+    faqSearch.addEventListener('input', (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      let visibleCount = 0;
+      faqItems.forEach((item) => {
+        const text = item.textContent.toLowerCase();
+        const match = text.includes(q);
+        item.style.display = match ? '' : 'none';
+        if (match) visibleCount++;
+      });
+      if (faqEmptyState) faqEmptyState.hidden = visibleCount > 0;
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     11. Lightbox Modal for News Release & Infografis (news-release.html)
+     ------------------------------------------------------------------------ */
+  const lightbox = document.getElementById('imageLightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxClose = document.getElementById('lightboxClose');
+  const lightboxTriggers = document.querySelectorAll('[data-lightbox-src]');
+
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden', 'true');
+  }
+
+  if (lightbox && lightboxImg && lightboxTriggers.length > 0) {
+    lightboxTriggers.forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        lightboxImg.src = trigger.dataset.lightboxSrc;
+        lightboxImg.alt = trigger.dataset.lightboxAlt || 'Pratinjau Gambar';
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+    });
+  }
 });

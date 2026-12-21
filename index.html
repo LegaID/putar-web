@@ -24,7 +24,20 @@
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link active">HOME</a></li>
           <li><a href="produk.html" class="nav-link">PRODUK</a></li>
-          <li><a href="about.html" class="nav-link">ABOUT US</a></li>
+          <li class="nav-dropdown">
+            <a href="about.html" class="nav-link nav-dropdown-toggle" aria-expanded="false">
+              ABOUT US
+              <svg class="nav-dropdown-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </a>
+            <div class="nav-dropdown-menu" role="menu">
+              <a href="about.html" class="nav-dropdown-link" role="menuitem">Tentang PUTAR</a>
+              <a href="artikel.html" class="nav-dropdown-link" role="menuitem">Artikel</a>
+              <a href="faq.html" class="nav-dropdown-link" role="menuitem">FAQ</a>
+              <a href="news-release.html" class="nav-dropdown-link" role="menuitem">News Release &amp; Media</a>
+            </div>
+          </li>
           <li>
             <a href="keranjang.html" class="nav-link">
               KERANJANG <span class="cart-badge" aria-label="Jumlah item keranjang">0</span>
@@ -85,22 +98,10 @@
         </div>
 
         <div class="video-wrapper fade-up">
-          <video id="teaserVideo" class="teaser-video" controls poster="assets/produk-3/foto-02.jpg" preload="none">
-            <source src="assets/teaser.mp4" type="video/mp4">
+          <video id="teaserVideo" class="teaser-video" controls playsinline preload="metadata" poster="assets/produk-3/foto-02.jpg">
+            <source src="assets/video-produk.mp4" type="video/mp4">
             Browser Anda tidak mendukung pemutaran video HTML5.
           </video>
-
-          <div class="video-placeholder-overlay" id="teaserPlayTrigger" role="button" tabindex="0" aria-label="Putar video teaser perjalanan tutup botol menjadi jam tangan">
-            <div class="play-circle-btn">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M8 5v14l11-7z"/>
-              </svg>
-            </div>
-            <p class="video-placeholder-title">Putar Video Teaser</p>
-            <p class="video-placeholder-note" id="teaserPlaceholderNote">
-              Sumber video: assets/teaser.mp4
-            </p>
-          </div>
         </div>
       </div>
     </section>

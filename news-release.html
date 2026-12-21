@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PUTAR di Media — News Release | PUTAR Time</title>
+  <meta name="description" content="News Release dan Video News Release (VNR) peluncuran PUTAR Time: Launching Jam Tangan dari Tutup Botol bersama Pandawara Group.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER STICKY -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="PUTAR Beranda">
+        <img src="assets/logo.png" alt="Logo PUTAR — Waktu yang Tidak Terbuang" class="brand-logo-img">
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">HOME</a></li>
+          <li><a href="produk.html" class="nav-link">PRODUK</a></li>
+          <li class="nav-dropdown">
+            <a href="about.html" class="nav-link nav-dropdown-toggle active" aria-expanded="false">
+              ABOUT US
+              <svg class="nav-dropdown-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </a>
+            <div class="nav-dropdown-menu" role="menu">
+              <a href="about.html" class="nav-dropdown-link" role="menuitem">Tentang PUTAR</a>
+              <a href="artikel.html" class="nav-dropdown-link" role="menuitem">Artikel</a>
+              <a href="faq.html" class="nav-dropdown-link" role="menuitem">FAQ</a>
+              <a href="news-release.html" class="nav-dropdown-link active" role="menuitem">News Release &amp; Media</a>
+            </div>
+          </li>
+          <li>
+            <a href="keranjang.html" class="nav-link">
+              KERANJANG <span class="cart-badge" aria-label="Jumlah item keranjang">0</span>
+            </a>
+          </li>
+          <li><a href="akun.html" class="nav-link">AKUN</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">MEDIA &amp; PERS</span>
+        <h1 class="page-banner-title">PUTAR di Media — News Release</h1>
+        <p class="page-banner-desc">
+          PUTAR Time: Launching Jam Tangan dari Tutup Botol
+        </p>
+      </div>
+    </section>
+
+    <!-- NEWS RELEASE & RINGKASAN ACARA -->
+    <section class="section">
+      <div class="container">
+        <div class="news-release-grid">
+          <div class="fade-up">
+            <!-- // TODO: ganti src ke gambar poster News Release resmi jika ada file terpisah -->
+            <button
+              type="button"
+              class="news-release-image-btn"
+              data-lightbox-src="assets/produk-3/foto-01.jpg"
+              data-lightbox-alt="News Release PUTAR Time: Launching Jam Tangan dari Tutup Botol"
+              aria-label="Perbesar gambar News Release">
+              <img src="assets/produk-3/foto-01.jpg" alt="News Release PUTAR Time: Launching Jam Tangan dari Tutup Botol">
+              <span class="zoom-hint-badge">Klik untuk perbesar</span>
+            </button>
+
+            <div style="margin-top:14px;">
+              <a href="assets/produk-3/foto-01.jpg" download="news-release-putar.jpg" class="btn btn-outline">
+                Lihat / Unduh Gambar Penuh
+              </a>
+            </div>
+          </div>
+
+          <aside class="event-summary-card fade-up">
+            <span class="eyebrow eyebrow-accent">RINGKASAN ACARA PELUNCURAN</span>
+            <h2>PUTAR Time: Launching Jam Tangan dari Tutup Botol</h2>
+            <ul class="event-meta-list">
+              <li><strong>Tema:</strong> Putar Bumi, Putar Waktu</li>
+              <li><strong>Waktu &amp; Lokasi:</strong> Rabu, 23 Desember 2026 | A609 Universitas Pembangunan Jaya</li>
+              <li><strong>Pembicara:</strong> Pandawara Group</li>
+              <li><strong>Data Pendukung:</strong> Timbulan sampah nasional Indonesia tahun 2024 sekitar 33,79 juta ton dengan plastik 19,64% atau ~6,64 juta ton (SIPSN KLHK, 2024).</li>
+            </ul>
+            <a href="#vnr" class="btn btn-primary">Tonton Video News Release (VNR)</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO NEWS RELEASE (VNR) -->
+    <section class="section section-alt" id="vnr">
+      <div class="container">
+        <div class="section-header-center fade-up">
+          <span class="eyebrow eyebrow-accent">TAYANGAN MEDIA</span>
+          <h2 class="section-heading">Video News Release (VNR)</h2>
+        </div>
+
+        <div class="video-wrapper fade-up">
+          <video class="teaser-video" controls playsinline preload="metadata" poster="assets/produk-3/foto-02.jpg">
+            <source src="assets/video-vnr.mov" type="video/quicktime">
+            <source src="assets/video-vnr.mov" type="video/mp4">
+            Browser Anda tidak mendukung pemutaran video HTML5. Silakan unduh atau buka video melalui tautan di bawah.
+          </video>
+        </div>
+        <div style="text-align:center; margin-top:18px;">
+          <a href="assets/video-vnr.mov" download="Video-VNR-PUTAR.mov" class="btn btn-outline">
+            Unduh / Buka Video VNR
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATERI MEDIA LAINNYA / PRESS KIT -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header-center fade-up">
+          <span class="eyebrow">DOKUMENTASI &amp; PRESS KIT</span>
+          <h2 class="section-heading">Materi Media Lainnya</h2>
+        </div>
+
+        <div class="vm-grid">
+          <!-- Kartu Infografis PUTAR -->
+          <article class="vm-card fade-up">
+            <span class="eyebrow">INFOGRAFIS</span>
+            <h3>Infografis PUTAR</h3>
+            <div class="infographic-frame" style="margin: 14px 0;">
+              <button
+                type="button"
+                class="news-release-image-btn"
+                data-lightbox-src="assets/infografis.png"
+                data-lightbox-alt="Infografis PUTAR: Data Timbulan Sampah Nasional dan Plastik Indonesia 2024"
+                aria-label="Perbesar gambar Infografis PUTAR">
+                <img src="assets/infografis.png" alt="Infografis PUTAR: Data Timbulan Sampah Nasional dan Plastik Indonesia 2024" class="infographic-img" loading="lazy">
+                <span class="zoom-hint-badge">Klik untuk perbesar</span>
+              </button>
+            </div>
+            <p style="font-size:0.94rem; color:var(--color-text-muted); margin-bottom:18px;">
+              Sepanjang 2024, timbulan sampah nasional Indonesia mencapai sekitar 33,79 juta ton. Sampah plastik menyumbang 19,64% atau sekitar 6,64 juta ton (SIPSN KLHK, 2024).
+            </p>
+            <div class="download-row">
+              <a href="assets/infografis.png" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Lihat Gambar</a>
+              <a href="assets/infografis.png" download="Infografis-PUTAR.png" class="btn btn-primary">Unduh Infografis</a>
+            </div>
+          </article>
+
+          <!-- Kartu Fact Sheet PUTAR -->
+          <article class="vm-card fade-up" id="fact-sheet">
+            <span class="eyebrow eyebrow-accent">FACT SHEET</span>
+            <h3>Fact Sheet PUTAR</h3>
+            <div class="infographic-frame" style="margin: 14px 0;">
+              <button
+                type="button"
+                class="news-release-image-btn"
+                data-lightbox-src="assets/fact-sheet-preview.jpg"
+                data-lightbox-alt="Fact Sheet PUTAR: Konsep Upcycling, Siklus Keberlanjutan, dan Produk Ramah Lingkungan"
+                aria-label="Perbesar gambar Fact Sheet PUTAR">
+                <img src="assets/fact-sheet-preview.jpg" alt="Fact Sheet PUTAR: Konsep Upcycling, Siklus Keberlanjutan, dan Produk Ramah Lingkungan" class="infographic-img" loading="lazy">
+                <span class="zoom-hint-badge">Klik untuk perbesar</span>
+              </button>
+            </div>
+            <p style="font-size:0.9rem; color:var(--color-text-muted); margin-bottom:18px;">
+              <strong>Format:</strong> PDF &bull; <strong>Ukuran:</strong> 3,76 MB
+            </p>
+            <div class="download-row">
+              <a href="assets/fact-sheet.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Lihat PDF</a>
+              <a href="assets/fact-sheet.pdf" download="Fact-Sheet-PUTAR.pdf" class="btn btn-primary">Unduh Fact Sheet (PDF)</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox-backdrop" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Pratinjau gambar diperbesar" aria-hidden="true">
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup pratinjau">&times;</button>
+      <img src="assets/produk-3/foto-01.jpg" alt="Pratinjau gambar" id="lightboxImg" class="lightbox-img">
+    </div>
+  </div>
+
+  <!-- FOOTER BERSAMA -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="footer-logo-capsule" aria-label="PUTAR Beranda">
+        <img src="assets/logo.png" alt="Logo PUTAR" class="footer-logo-img" loading="lazy">
+      </a>
+      <p class="footer-brand">PUTAR. Waktu yang Tidak Terbuang</p>
+
+      <div class="footer-links-row">
+        <a href="https://instagram.com/putarwaktu.ofc" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti email asli -->
+        <a href="mailto:hello@putar.id">Email</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link YouTube asli -->
+        <a href="#">YouTube</a>
+      </div>
+
+      <div class="footer-links-row">
+        <!-- // TODO: ganti link kebijakan privasi -->
+        <a href="#">Kebijakan Privasi</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link syarat & ketentuan -->
+        <a href="#">Syarat &amp; Ketentuan</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <!-- // TODO: ganti link info pengiriman -->
+        <a href="#">Info Pengiriman</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PUTAR. Hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

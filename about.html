@@ -24,7 +24,20 @@
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">HOME</a></li>
           <li><a href="produk.html" class="nav-link">PRODUK</a></li>
-          <li><a href="about.html" class="nav-link active">ABOUT US</a></li>
+          <li class="nav-dropdown">
+            <a href="about.html" class="nav-link nav-dropdown-toggle active" aria-expanded="false">
+              ABOUT US
+              <svg class="nav-dropdown-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </a>
+            <div class="nav-dropdown-menu" role="menu">
+              <a href="about.html" class="nav-dropdown-link active" role="menuitem">Tentang PUTAR</a>
+              <a href="artikel.html" class="nav-dropdown-link" role="menuitem">Artikel</a>
+              <a href="faq.html" class="nav-dropdown-link" role="menuitem">FAQ</a>
+              <a href="news-release.html" class="nav-dropdown-link" role="menuitem">News Release &amp; Media</a>
+            </div>
+          </li>
           <li>
             <a href="keranjang.html" class="nav-link">
               KERANJANG <span class="cart-badge" aria-label="Jumlah item keranjang">0</span>
@@ -126,11 +139,34 @@
               Ringkasan liputan peluncuran jam tangan berkelanjutan PUTAR dari limbah tutup botol plastik daur ulang.
             </p>
             <div>
-              <!-- // TODO: ganti href="#" dengan link berita asli -->
-              <a href="#" class="btn btn-outline">Baca Selengkapnya</a>
+              <a href="news-release.html" class="btn btn-outline">Baca Selengkapnya</a>
             </div>
           </div>
         </article>
+
+        <!-- Hub Navigasi 5 Konten Baru -->
+        <div class="about-hub-grid">
+          <a href="artikel.html" class="about-hub-card fade-up">
+            <span class="eyebrow">BACAAN</span>
+            <h3>Artikel &amp; Cerita PUTAR</h3>
+            <p>Baca 3 artikel lengkap tentang inovasi jam tangan sustainable, gaya hidup generasi muda, dan cerita di balik tutup botol.</p>
+            <span class="about-hub-link">Lihat Semua Artikel &rarr;</span>
+          </a>
+
+          <a href="faq.html" class="about-hub-card fade-up">
+            <span class="eyebrow eyebrow-accent">TANYA JAWAB</span>
+            <h3>FAQ — Mengenal PUTAR</h3>
+            <p>Temukan jawaban atas 12 pertanyaan yang sering diajukan mengenai konsep, material, perawatan, dan visi PUTAR.</p>
+            <span class="about-hub-link">Buka Halaman FAQ &rarr;</span>
+          </a>
+
+          <a href="news-release.html#fact-sheet" class="about-hub-card fade-up">
+            <span class="eyebrow">MEDIA &amp; PRESS KIT</span>
+            <h3>News Release, VNR &amp; Fact Sheet</h3>
+            <p>Lihat rilis berita peluncuran PUTAR Time, Video News Release (VNR), Fact Sheet, serta infografis resmi.</p>
+            <span class="about-hub-link">Buka Press Kit &rarr;</span>
+          </a>
+        </div>
       </div>
     </section>
 
